@@ -31,6 +31,22 @@ const banners = [
       "Naše nová realizace – moderní salon v centru Liberce, kde se dřevo potkává s mramorem.",
   },
   {
+    img: "/assets/images/bannerImg/linkeovi.jpg",
+    imgSmall: "/assets/images/bannerImg/linkeovi-small.jpg",
+    href: "/portfolio/rekonstrukce-domu-linkeovi",
+    title: "Rekonstrukce rodinného domu Linkeových",
+    description:
+      "Nová realizace – nadčasová mikrocementová koupelna s oblými tvary, mědí a saunou.",
+  },
+  {
+    img: "/assets/images/bannerImg/momento.jpg",
+    imgSmall: "/assets/images/bannerImg/momento-small.jpg",
+    href: "/portfolio/restaurace-momento-della-pasta",
+    title: "Restaurace Momento della Pasta",
+    description:
+      "Nová realizace – útulná italská trattoria s čerstvými těstovinami a rustikální atmosférou.",
+  },
+  {
     img: "/assets/images/bannerImg/fitness-1.webp",
     imgSmall: "/assets/images/bannerImg/fitness-1-small.webp",
     link: "navrhy-komercnich-interieru",

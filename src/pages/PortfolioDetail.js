@@ -40,7 +40,7 @@ const PortfolioDetail = () => {
         title={`${portfolioItem.name} | Portfolio | Lenka Design`}
         description={portfolioItem.scope || portfolioItem.description || portfolioItem.name}
         keywords="interiérový design, architektura, Lenka Design, Lenka Stádníková, design interiéru, design interiéru v liberci, design v liberci, ceník poskytovaných služeb Lenka Design"
-        image={(portfolioItem.gallery && portfolioItem.gallery[0]) || portfolioItem.image}
+        image={portfolioItem.imgSmall || (portfolioItem.images && portfolioItem.images[0]) || (portfolioItem.gallery && portfolioItem.gallery[0]) || portfolioItem.image}
         canonical={`/portfolio/${portfolioItem.nav}`}
         breadcrumbs={[
           { name: "Domů", url: "/" },

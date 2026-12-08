@@ -17,7 +17,6 @@
       "/assets/images/product/preciosa1.jpeg",
       "/assets/images/product/preciosa7.jpeg",
       "/assets/images/product/preciosa8.jpeg",
-
       "/assets/images/gallery/komercni-projekty12.jpg",
       "/assets/images/gallery/komercni-projekty13.jpg",
       "/assets/images/gallery/komercni-projekty14.jpg",
@@ -30,7 +29,19 @@
       "/assets/images/gallery/komercni-projekty6.jpeg",
       "/assets/images/gallery/komercni-projekty8.jpeg",
       "/assets/images/gallery/komercni-projekty9.jpeg",
-      "/assets/images/gallery/komercni-projekty10.jpeg"
+      "/assets/images/gallery/komercni-projekty10.jpeg",
+      "/assets/images/product/momento1.jpg",
+      "/assets/images/product/momento2.jpg",
+      "/assets/images/product/momento3.jpg",
+      "/assets/images/product/momento5.jpg",
+      "/assets/images/product/momento9.jpg",
+      "/assets/images/product/momento11.jpg",
+      "/assets/images/product/preciosaNew1.jpg",
+      "/assets/images/product/preciosaNew3.jpg",
+      "/assets/images/product/preciosaNew4.jpg",
+      "/assets/images/product/preciosaNew6.jpg",
+      "/assets/images/product/preciosaNew7.jpg",
+      "/assets/images/product/preciosaNew9.jpg"
     ]
   },
   {
@@ -65,7 +76,10 @@
       "/assets/images/gallery/cely-dum3.jpeg",
       "/assets/images/gallery/cely-dum4.jpeg",
       "/assets/images/gallery/cely-dum5.jpeg",
-      "/assets/images/gallery/cely-dum6.jpeg"
+      "/assets/images/gallery/cely-dum6.jpeg",
+      "/assets/images/product/linke12.jpg",
+      "/assets/images/product/linke13.jpg",
+      "/assets/images/product/linke14.jpg"
     ]
   },
   {
@@ -76,7 +90,6 @@
     "gallery": [
       "/assets/images/service/homestaging_large3.jpeg",
       "/assets/images/service/homestaging_large4.jpeg",
-     
       "/assets/images/gallery/homestaging2.jpeg",
       "/assets/images/service/homestaging_large7.jpeg",
       "/assets/images/service/homestaging_large8.jpeg",
@@ -119,7 +132,10 @@
       "/assets/images/gallery/obyvaci-pokoje3.jpeg",
       "/assets/images/gallery/obyvaci-pokoje5.jpeg",
       "/assets/images/gallery/obyvaci-pokoje6.jpeg",
-      "/assets/images/gallery/obyvaci-pokoje7.jpeg"
+      "/assets/images/gallery/obyvaci-pokoje7.jpeg",
+      "/assets/images/product/luksch10.jpg",
+      "/assets/images/product/luksch11.jpg",
+      "/assets/images/product/luksch12.jpg"
     ]
   },
   {
@@ -149,7 +165,13 @@
       "/assets/images/gallery/loznice6.jpeg",
       "/assets/images/gallery/loznice7.jpeg",
       "/assets/images/gallery/loznice8.jpeg",
-      "/assets/images/product/byt-desná6.jpeg"
+      "/assets/images/product/byt-desná6.jpeg",
+      "/assets/images/product/luksch1.jpg",
+      "/assets/images/product/luksch2.jpg",
+      "/assets/images/product/luksch3.jpg",
+      "/assets/images/product/luksch4.jpg",
+      "/assets/images/product/luksch6.jpg",
+      "/assets/images/product/luksch8.jpg"
     ]
   },
   {
@@ -169,7 +191,15 @@
       "/assets/images/gallery/koupelny12.jpeg",
       "/assets/images/gallery/koupelny13.jpeg",
       "/assets/images/gallery/koupelny14.jpeg",
-      "/assets/images/gallery/koupelny15.jpeg"
+      "/assets/images/gallery/koupelny15.jpeg",
+      "/assets/images/product/linke1.jpg",
+      "/assets/images/product/linke2.jpg",
+      "/assets/images/product/linke4.jpg",
+      "/assets/images/product/linke5.jpg",
+      "/assets/images/product/linke6.jpg",
+      "/assets/images/product/linke7.jpg",
+      "/assets/images/product/linke9.jpg",
+      "/assets/images/product/linke11.jpg"
     ]
   },
   {
@@ -183,7 +213,9 @@
       "/assets/images/gallery/wellness3.jpeg",
       "/assets/images/gallery/wellness4.jpeg",
       "/assets/images/gallery/wellness5.jpeg",
-      "/assets/images/gallery/wellness6.jpeg"
+      "/assets/images/gallery/wellness6.jpeg",
+      "/assets/images/product/linke3.jpg",
+      "/assets/images/product/linke10.jpg"
     ]
   },
   {
@@ -199,7 +231,13 @@
       "/assets/images/gallery/chodby2.jpeg",
       "/assets/images/gallery/chodby3.jpeg",
       "/assets/images/gallery/chodby4.jpeg",
-      "/assets/images/gallery/chodby5.jpeg"    ]
+      "/assets/images/gallery/chodby5.jpeg",
+      "/assets/images/product/vrabec1.jpg",
+      "/assets/images/product/vrabec2.jpg",
+      "/assets/images/product/vrabec3.jpg",
+      "/assets/images/product/vrabec4.jpg",
+      "/assets/images/product/vrabec9.jpg"
+    ]
   },
   {
     "id": 12,
@@ -212,7 +250,12 @@
       "/assets/images/gallery/nabytek-na-miru3.jpeg",
       "/assets/images/gallery/nabytek-na-miru4.jpeg",
       "/assets/images/gallery/nabytek-na-miru5.jpeg",
-      "/assets/images/gallery/nabytek-na-miru6.jpeg"
+      "/assets/images/gallery/nabytek-na-miru6.jpeg",
+      "/assets/images/product/vrabec5.jpg",
+      "/assets/images/product/vrabec6.jpg",
+      "/assets/images/product/vrabec7.jpg",
+      "/assets/images/product/vrabec8.jpg",
+      "/assets/images/product/luksch5.jpg"
     ]
   }
 ]
