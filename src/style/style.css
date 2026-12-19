@@ -14656,11 +14656,15 @@ header .submenu .sub-dropdown .submenu li a:hover {
 
 .sub-dropdown .submenu.third-lvl {
   opacity: 0 !important;
-  min-width: 185px !important;
-  left: 100% !important;
+  min-width: 260px !important;
+  left: auto !important;
+  right: 100% !important;
   top: -13% !important;
   margin: 0;
   border-radius: 0 !important;
+}
+.sub-dropdown .submenu.third-lvl.base li a {
+  white-space: nowrap;
 }
 
 .sub-dropdown .third-lvl {
@@ -14679,7 +14683,8 @@ header .submenu .sub-dropdown .submenu li a:hover {
   opacity: 1 !important;
   min-width: 185px !important;
   top: 0 !important;
-  right: 3px;
+  right: 100%;
+  left: auto;
   display: block !important;
 }
 
@@ -24653,11 +24658,15 @@ object-fit: cover;
 }
 .sub-dropdown .submenu.third-lvl {
   opacity: 0 !important;
-  min-width: 185px !important;
-  left: 100% !important;
+  min-width: 260px !important;
+  left: auto !important;
+  right: 100% !important;
   top: -13% !important;
   margin: 0;
   border-radius: 0 !important;
+}
+.sub-dropdown .submenu.third-lvl.base li a {
+  white-space: nowrap;
 }
 .sub-dropdown .submenu.third-lvl.base {
   display: none !important;
@@ -24669,7 +24678,8 @@ object-fit: cover;
   opacity: 1 !important;
   min-width: 185px !important;
   top: 0 !important;
-  right: 3px;
+  right: 100%;
+  left: auto;
   display: block !important;
 }
 .sub-dropdown:hover .submenu.third-lvl.base li {
@@ -24691,7 +24701,8 @@ header.heder-two .sub-dropdown:hover .submenu.third-lvl.base {
   opacity: 1 !important;
   min-width: 185px !important;
   top: 0 !important;
-  right: 3px;
+  right: 100%;
+  left: auto;
   display: block;
   margin-left: 0 !important;
 }
@@ -24718,7 +24729,8 @@ header.header-three .sub-dropdown:hover .submenu.third-lvl.base {
   opacity: 1 !important;
   min-width: 185px !important;
   top: 0 !important;
-  right: 3px;
+  right: 100%;
+  left: auto;
   display: block;
   margin-left: 0 !important;
 }
