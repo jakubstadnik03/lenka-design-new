@@ -66,6 +66,38 @@ const Header = () => {
                         <li className="lim">
                           <a
                             className="mobile-menu-link"
+                            href="/portfolio/restaurace-momento-della-pasta"
+                          >
+                            Restaurace Momento della Pasta
+                          </a>
+                        </li>
+                        <li className="lim">
+                          <a
+                            className="mobile-menu-link"
+                            href="/portfolio/rekonstrukce-domu-linkeovi"
+                          >
+                            Rekonstrukce rodinného domu
+                          </a>
+                        </li>
+                        <li className="lim">
+                          <a
+                            className="mobile-menu-link"
+                            href="/portfolio/rekonstrukce-bytu-lukschovi"
+                          >
+                            Rekonstrukce bytu
+                          </a>
+                        </li>
+                        <li className="lim">
+                          <a
+                            className="mobile-menu-link"
+                            href="/portfolio/predsin-na-miru-vrabec"
+                          >
+                            Vstupní hala a předsíň
+                          </a>
+                        </li>
+                        <li className="lim">
+                          <a
+                            className="mobile-menu-link"
                             href="/portfolio/vila-albatros"
                           >
                             Vila Albatros

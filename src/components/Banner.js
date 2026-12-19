@@ -34,7 +34,7 @@ const banners = [
     img: "/assets/images/bannerImg/linkeovi.jpg",
     imgSmall: "/assets/images/bannerImg/linkeovi-small.jpg",
     href: "/portfolio/rekonstrukce-domu-linkeovi",
-    title: "Rekonstrukce rodinného domu Linkeových",
+    title: "Rekonstrukce rodinného domu",
     description:
       "Nová realizace – nadčasová mikrocementová koupelna s oblými tvary, mědí a saunou.",
   },
